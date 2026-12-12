@@ -1,0 +1,656 @@
+<!-- navbar start -->
+<section>
+    <!-- navbar start -->
+    <section>
+        <div class="navbar navbar-expand-lg py-3 bg-dark text-white">
+            <div class="container-fluid">
+                <a class="navbar-brand {{ request()->is('/') ? 'activee' : '' }}" href="{{ route('home.page') }}"><img
+                        src="{{ asset('assets/images/photo_2025-11-29_19-13-15.jpg') }}" width="75" alt="logo"></a>
+
+                <button class="navbar-toggler d-lg-none background_orange" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapsibleNavId" aria-controls="collapsibleNavId" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavId">
+                    <ul class="navbar-nav me-auto text-center mx-auto mt-lg-0"
+                        style="border: solid 1px; border-radius: 100vmax;
+                ">
+                        <ul class="navbar-nav mx-auto mt-2 mt-lg-0 d-flex flex-wrap text-center">
+                            <li class="nav-item">
+                                <a class="white nav-link {{ request()->is('/') ? 'activee' : '' }}"
+                                    href="{{ route('home.page') }}" aria-current="page">Home
+                                    <span class="visually-hidden">(current)</span></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="white nav-link nav-hover {{ request()->is('game') ? 'activee' : '' }}"
+                                    href="{{ route('game.page') }}">Games</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="white {{ request()->is('eatry') ? 'activee' : '' }} nav-link nav-hover"
+                                    href="{{ route('eatry.page') }}">Menu</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="white nav-link dropdown-toggle" href="#" id="dropdownId"
+                                    data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Service</a>
+                                <div class="dropdown-menu" aria-labelledby="dropdownId"
+                                    style="background-color: #212529;">
+                                    <a class="dropdown-item text-center wheat {{ request()->is('fitness') ? 'activee' : '' }}"
+                                        href="{{ route('fitness.page') }}">Fitness Center</a>
+                                    <hr class="wheat">
+                                    <a class="dropdown-item text-center wheat {{ request()->is('vip') ? 'activee' : '' }}"
+                                        href="{{ route('vip.page') }}">VIP Loudge</a>
+                                    <hr class="wheat">
+                                    <a class="dropdown-item text-center wheat {{ request()->is('saloon') ? 'activee' : '' }}"
+                                        href="{{ route('saloon.page') }}">Saloon</a>
+                                    <hr class="wheat">
+                                    <a class="dropdown-item text-center wheat {{ request()->is('pool') ? 'activee' : '' }}"
+                                        href="{{ route('pool.page') }}">Pool Bar</a>
+                                    <hr class="wheat">
+                                    <a class="dropdown-item text-center wheat {{ request()->is('planning') ? 'activee' : '' }}"
+                                        href="{{ route('planning.page') }}">Catering and event
+                                        planning</a>
+                                    <hr class="wheat">
+                                    <a class="dropdown-item text-center wheat {{ request()->is('rooftop') ? 'activee' : '' }}"
+                                        href="{{ route('rooftop.page') }}">Rooftop Lounge</a>
+                                    <hr class="wheat">
+                                    <a class="dropdown-item text-center wheat {{ request()->is('pastry') ? 'activee' : '' }}"
+                                        href="{{ route('pastry.page') }}">Pastry And Bread</a>
+                                    <hr class="wheat">
+                                </div>
+                            </li>
+                        </ul>
+
+                    </ul>
+                    <div class="text-center text-sm-center">
+                        <a href="{{ route('contact.page') }}">
+                            <div button type="button"
+                                class="button_eatry btn btn mt-3 white {{ request()->is('contact') ? 'activee' : '' }}"
+                                style=" border: solid 1px; border-radius: 100vmax;">
+                                contact us
+                            </div>
+                        </a>
+                    </div>
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            {{-- <a class="nav-link" href="{{ route('login') }}">{{ __('Cart') }}</a> --}}
+                            <a href="#" class="nav-link position-relative me-3">
+                                <i class="fa-solid fa-shopping-cart"></i>
+                                @auth
+                                    <span
+                                        class="position-absolute top-0 start-100 translate-middle text-bg-danger d-grid border border-light rounded-circle"
+                                        style="width: 20px; height: 20px; place-content: center;">
+                                        <small class="small" style="font-size: 10px;">
+                                            {{ Auth::user()->count() }}
+                                        </small>
+                                    </span>
+                                @endauth
+                            </a>
+                        </li>
+                        <!-- Authentication Links -->
+                        @guest
+                            @if (Route::has('login'))
+                                <li class="nav-item">
+                                    <a class="nav-link" href="{{ route('login') }}">{{ __('Login') }}</a>
+                                </li>
+                            @endif
+
+                            @if (Route::has('register'))
+                                <li class="nav-item">
+                                    <a class="nav-link" href="{{ route('register') }}">{{ __('Register') }}</a>
+                                </li>
+                            @endif
+                        @else
+                            <li class="nav-item dropdown">
+                                <a id="navbarDropdown" class="nav-link dropdown-toggle" href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" v-pre>
+                                    {{ Auth::user()->name }}
+                                </a>
+
+                                <div class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+
+                                    @if (Auth::user()->role == 'admin')
+                                        <a href="#" class="dropdown-item"> Categories </a>
+                                        <a href="#" class="dropdown-item"> Gallery </a>
+                                        <a href="#" class="dropdown-item"> Products </a>
+                                        <a href="#" class="dropdown-item"> Orders </a>
+                                    @else
+                                        <a href="#" class="dropdown-item">My Cart </a>
+                                        <a href="#" class="dropdown-item">My Orders </a>
+                                        <a href="{{ route('profile.edit') }}" class="dropdown-item">profile</a>
+                                    @endif
+
+
+                                    <a class="dropdown-item" href="{{ route('logout') }}"
+                                        onclick="event.preventDefault();
+                                                 document.getElementById('logout-form').submit();">
+                                        {{ __('Logout') }}
+                                    </a>
+
+                                    <form id="logout-form" action="{{ route('logout') }}" method="POST"
+                                        class="d-none">
+                                        @csrf
+                                    </form>
+                                </div>
+                            </li>
+                        @endguest
+                    </ul>
+                </div>
+
+            </div>
+            </nav>
+        </div>
+    </section>
+    <!-- navbar end -->
+    {{-- <nav class="navbar navbar-expand-lg py-3 fixed-top blur " style="background-color: #ddab2c9f;">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="{{ route('home.page') }}"><img src="{{ asset('assets/images/photo_2025-11-29_19-13-15.jpg') }}"
+                        width="75" alt="logo"></a>
+
+                <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapsibleNavId" aria-controls="collapsibleNavId" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavId">
+                    <ul class="navbar-nav me-auto text-center mx-auto mt-lg-0" style="border: white solid 1px; border-radius: 100vmax;
+                ">
+                        <ul class="navbar-nav mx-auto mt-2 mt-lg-0 d-flex flex-wrap text-center">
+                            <li class="nav-item">
+                                <a class="nav-link active-index" href="{{ route('home.page') }}" aria-current="page">Home
+                                    <span class="visually-hidden">(current)</span></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-hover index-hover" href="{{ route('game.page') }}">Games</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-hover index-hover" href="{{ route('eatry.page') }}">Menu</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle index-hover" href="#" id="dropdownId"
+                                    data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Service</a>
+                                <div class="dropdown-menu" aria-labelledby="dropdownId"
+                                    style="background-color: var(--primary);">
+                                    <a class="dropdown-item text-center index-service-hover" href="{{ route('fitness.page') }}">Fitness Center</a>
+                                    <hr>
+                                    <a class="dropdown-item text-center" href="{{ route('vip.page') }}">VIP Loudge</a>
+                                    <hr>
+                                    <a class="dropdown-item text-center" href="{{ route('saloon.page') }}">Saloon</a>
+                                    <hr>
+                                    <a class="dropdown-item text-center" href="{{ route('pool.page') }}">Pool Bar</a>
+                                    <hr>
+                                    <a class="dropdown-item text-center" href="{{ route('planning.page') }}">Catering and event
+                                        planning</a>
+                                    <hr>
+                                    <a class="dropdown-item text-center" href="{{ route('rooftop.page') }}">Rooftop Lounge</a>
+                                    <hr>
+                                    <a class="dropdown-item text-center" href="{{ route('pastry.page') }}">Pastry And Bread</a>
+                                    <hr>
+                                </div>
+                            </li>
+                        </ul>
+
+                    </ul>
+                    <div class="text-center text-sm-center">
+                        <a href="{{ route('contact.page') }}">
+                            <div button type="button" class="button btn text-white mt-3"
+                                style=" border: white solid 1px; border-radius: 100vmax;">
+                                contact us
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </nav> --}}
+</section>
+<!-- navbar end -->
+
+
+<!-- Footer starts -->
+    <section class="">
+        <footer class=" text-lg-start text-body-light text-black" style="background-color: black">
+            <!-- Section: Social media -->
+
+            <section class="d-flex justify-content-between p-4" style="background-color: black">
+                <!-- Left -->
+                <div class="me-5 text-light">
+                    <span>Get connected with us on social networks:</span>
+                </div>
+                <!-- Left -->
+
+                <!-- Right -->
+                <div>
+                    <!-- <a href="https://m.facebook.com/?wtsid=rdr_0tO9OEiiul07JYYzH" style="text-decoration: none;"
+                        class="text-white me-4">
+                        <i class="fab fa-facebook-f"></i>
+                    </a> -->
+                    <a href="https://x.com/" class="text-white me-4" style="text-decoration: none;">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="google.com" class="text-white me-4" style="text-decoration: none;">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.instagram.com/leslieamadii/" blank class="text-white me-4"
+                        style="text-decoration: none;">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <!-- <a href="linkedin.com" class="text-white me-4" style="text-decoration: none;">
+                        <i class="fab fa-linkedin"></i>
+                    </a> -->
+                </div>
+            </section>
+            <!-- Right -->
+
+            <!-- Section: Social media -->
+
+            <!-- Section: Links  -->
+            <section class="">
+                <div class="container text-center text-md-start mt-5">
+                    <!-- Grid row -->
+                    <div class="row mt-3">
+                        <!-- Grid column -->
+                        <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                            <!-- Content -->
+                            <img src="assets/images/photo_2025-11-29_19-13-15.jpg"
+                                style="width: 8rem;border-radius: 1rem;"> <br>
+                            <!-- <h1 class="text-uppercase fw-bold"> <span style="color: blue;">se</span><span
+                                    style="color: red;">ka</span><span style="color: blue;">ni</span></h1> -->
+                            <hr class="mb-4 mt-0 d-inline-block mx-auto"
+                                style="width: 60px; background-color: black; height: 2px" />
+                            <p>
+                                A place where everything meets.
+                            </p>
+                        </div>
+                        <!-- Grid column -->
+
+                        <!-- Grid column -->
+                        <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                            <!-- Links -->
+                            <h6 class="text-uppercase fw-bold" style="color: #ddab2c;">collections</h6>
+                            <hr class="mb-4 mt-0 d-inline-block mx-auto"
+                                style="width: 60px; background-color: black; height: 2px" />
+                            <p>
+                                <a href="#" class="text-white text-decoration-none">Bungalow</a>
+                            </p>
+                            <p>
+                                <a href="#" class="text-white text-decoration-none">Duplex</a>
+                            </p>
+                            <p>
+                                <a href="#" class="text-white text-decoration-none">Vilas</a>
+                            </p>
+                            <p>
+                                <a href="#" class="text-white text-decoration-none">Apartment</a>
+                            </p>
+                            <p>
+                                <a href="#" class="text-white text-decoration-none">condo</a>
+                            </p>
+                        </div>
+                        <!-- Grid column -->
+
+                        <!-- Grid column -->
+                        <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                            <!-- Links -->
+                            <h6 class="text-uppercase fw-bold" style="color: #ddab2c;">Useful links</h6>
+                            <hr class="mb-4 mt-0 d-inline-block mx-auto"
+                                style="width: 60px; background-color: black; height: 2px" />
+                            <p>
+                                <a href="#" class="text-white text-decoration-none">Your Account</a>
+                            </p>
+                            <p>
+                                <a href="index.html" class="text-white text-decoration-none">Home</a>
+                            </p>
+                            <p>
+                                <a href="contact.html" class="text-white text-decoration-none">Contact us</a>
+                            </p>
+                            <p>
+                                <a href="eatry.html" class="text-white text-decoration-none text-capitalize">eatry</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </footer>
+    </section>
+    <!-- footer ends -->
+
+
+
+
+<section class="website">
+	<!--  
+	website for downloading resources 
+		website for finding pics: unsplash, freepik, pexel
+
+		logos: clipartmax 
+
+		icons: fontawesome.com
+
+		background image/ animation: storyset.com
+
+		color inspiration: colorhunt.com
+
+		font styles: fonts.google.com
+
+		domain names/hosting website: namecheap.com, hostgator.com, hostinger.com, qservers
+		
+		free hosting website: vercel.com, github.com note u need to sign into both website 
+
+		getbooststrap.com
+
+		extention: PHP Intelephense
+		
+		datebase : firebase, prisma, postgres, mysql
+	-->
+</section>
+
+<section class="extensions">
+	<!-- 
+		liveserver
+		bootstrap 5 snippets
+		intellisense for css
+
+	-->
+</section>
+
+<!-- structure of a basic html file -->
+
+<DOCTYPE html>
+	<html lang="en">
+
+	<head>
+		<!--list of atribute in the <head> tag 
+	1. <title>: used to name the title of the web page of website
+	2. -->
+	</head>
+
+	<body>
+
+	</body>
+
+	</html>
+
+	<section>
+		<!-- Header -->
+
+		<!-- There are 6 header tags which varies from <h1> to <h6> -->
+
+		<h1> hello </h1>
+		<h2> hello </h2>
+		<h3> hello </h3>
+		<h4> hello </h4>
+		<h5> hello </h5>
+		<h6> hello </h6>
+	</section>
+
+	<section>
+		<!-- How to inset a picture -->
+
+		<img src="images/3.jpg" alt="web development" width="400">
+		<!--
+	list of attribte in the <img> tag 
+	1. "alt": "alternative" the <alt> attribute is used to discribe the the name of a picture for dose who use screen reader
+	2. "src": specifies the path to the image file 
+	3. "width": the <width> attribute describes the size of a picture
+	4. "height": set the height of the imagesin pixel or percentage 
+	-->
+	</section>
+
+	<section>
+		<!-- How to make a list -->
+
+		<ol>
+			<li> pen </li>
+			<li> book </li>
+		</ol>
+
+		<ul>
+			<li> pen </li>
+			<li> book </li>
+		</ul>
+		<!--there are generally 2 types of list which are the odered list <ol> and the unodered list <ul> -->
+	</section>
+
+	<section>
+		<!-- how to make a table -->
+
+		<table border="1" cellpadding="20">
+			<thead>
+				<tr>
+					<th>S/N</th>
+					<th>Name</th>
+					<th>Age</th>
+					<th>Class</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>1</td>
+					<td>leslie</td>
+					<td>20</td>
+					<td>uni</td>
+				</tr>
+				<tr>
+					<td>2</td>
+					<td>victory</td>
+					<td>24</td>
+					<td>uni</td>
+				</tr>
+				<tr>
+					<td>2</td>
+					<td>elvis</td>
+					<td>26</td>
+					<td>uni</td>
+				</tr>
+			</tbody>
+		</table>
+	</section>
+
+	<section class="form">
+
+		<!-- How to make a form -->
+
+		<form action="#">
+
+			<label for="text">full name:</label>
+			<input type="time" required placeholder="Name">
+			<!-- list of attribute in the <input> tag
+	type="
+	1. text
+	2. password
+	3. checkbox
+	4. button
+	5. file
+	6. date
+	7. datetime-local
+	8. email
+	9. color
+	10. hidden
+	11. number
+	12. radio
+	13. time
+	" 
+	-->
+			<br>
+			<button>Submit</button> <br>
+
+			<label for="text">state of origin</label>
+			<select required>
+				<option></option>
+				<option>imo</option>
+				<option>port harcourt</option>
+			</select><br>
+			<label> leave a comment</label><br>
+			<textarea cols="30" rows="10"></textarea>
+		</form>
+	</section>
+
+	<section class="video">
+
+		<!-- how to make a video and Audio -->
+
+		<video autoplay muted loop width="400px">
+			<source src="video/bg-video.mp4" src="video/bg-video.eve">
+			<!-- the <source> element is used to create mutiple link for a vid incase the vid extension is not supported in your browser -->
+		</video>
+
+		<!-- list of attribute that can be added to a <video/audio>
+ "src"
+ "controls"
+ "loop"
+ "autoplay"
+ "muted"
+ -->
+
+	</section>
+
+	<section class="embeding">
+		<!-- how to embed videos and map to your document -->
+
+		<u>EMBEDING YOUTUBE VIDEOS AND MAPS TO YOUR DOCUMENTS</u>
+
+		<u> Youtube Videos </u>
+
+		Visit www.youtube.com
+		Play a video you want to embed.
+		Right click on the video and copy the Embed Code.
+		Paste the code on your document.
+
+		<u> Google Maps </u>
+
+		Visit maps.google.com
+		Search out a location
+		Select share and click on embed map.
+		Specify map size and Copy Embed code
+		Paste embed code on your document.
+	</section>
+
+
+	<!-- introdution to visual stuido code -->
+
+	<!-- how to link a css file -->
+
+	<!DOCTYPE html>
+	<html lang="en">
+
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Document</title>
+		<link rel="stylesheet" href="css/My_Note.css">
+		<link rel="stylesheet" href="css/bootstrap.min.css">
+	</head>
+
+	<body>
+
+		<section class="class/id">
+			<!-- how to use the class and id element -->
+
+			<p class="me">
+				Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus, necessitatibus?
+			</p>
+			<p id="me">
+				Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus, necessitatibus?
+			</p>
+		</section>
+
+		<section class="shadow">
+			<!-- how to style and use the shadow element -->
+			<div>
+
+				<div class="box">
+					Lorem, ipsum.
+				</div>
+
+				<p class="text">
+					Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aperiam eveniet ut fuga incidunt, totam
+					minus recusandae soluta molestias at maiores, ipsum, optio impedit iusto? Et incidunt corrupti
+					accusantium sequi delectus nobis omnis, rem optio sapiente doloribus saepe magni? Alias, natus!
+				</p>
+			</div>
+		</section>
+
+		<section class="combinator">
+			<div class="warp">
+				<ul>
+					<li class="first">item 1</li>
+					<li>item 2</li>
+					<li>item 3</li>
+					<li>
+						<ul>
+							<li>second 1</li>
+							<li>second 2</li>
+							<li>second 3</li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+		</section>
+
+		<section class="navbars">
+
+
+		</section>
+
+		<section class="position">
+
+			<div class="wrap"></div>
+			<div class="static">
+				static
+			</div>
+			<div class="relative">
+				relative
+				<div class="ball"></div>
+			</div>
+			<div class="absolute">
+				absolute
+			</div>
+			<div class="fixed">
+				fixed
+			</div>
+			<div class="sticky">
+				sticky
+			</div>
+			</div>
+		</section>
+
+		<section class="bootstrap">
+			<!-- note you must link both your js and css file -->
+			<section>
+				<div class="container fs-4 fw-semibold text-capitalize text-center lh-lg text-info text-decoration-underline bg-white border border-5 border-black rounded w-50 px-5 py-5 mx-auto " >
+					Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laborum obcaecati officia accusantium non ea minima maiores expedita est explicabo aliquam. Iste iure dicta sunt! Commodi magnam recusandae animi atque enim, similique sunt id quo modi nesciunt natus consequatur fuga. Ab, magni similique? Et odit hic quaerat. Non tempora eius qui. Laborum impedit, quibusdam cumque sit odit aliquid nesciunt repellendus veniam ipsum accusantium reprehenderit dolorem fugiat esse, ab hic doloremque. Cumque facilis, iste hic voluptatem provident repudiandae debitis ullam soluta amet totam nihil repellendus ex culpa numquam possimus dignissimos delectus corrupti, molestiae quibusdam explicabo eum mollitia? Eveniet porro minima esse cumque.
+					
+				</div>
+				<div class="text-center"> 
+					<img src="images/cat.jpg" alt="" class="img-thumbnail w-25 shadow-lg">
+				</div>
+				<img src="images/first.jpg" alt="" class="img-thumbnail w-25 d-block ms-auto ">
+				
+			</section>
+
+		</section>
+
+		<section class="transition">
+			<div class="text-center">
+				<button class="btn btn-danger">
+					learn more
+				</button>
+			</div>
+		</section>
+		<section class="animation text-center">
+			<h1>Hello, world!</h1>
+		</section>
+		<div class="test text-center">
+			<img src="images/cat.jpg" alt="">
+		</div>
+		<div class="circle text-center">
+			Hello
+		</div>
+
+
+
+
+		<link rel="stylesheet" href="js/bootstrap.bundle.min.js">
+	</body>
+
+	</html>

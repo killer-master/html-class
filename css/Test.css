@@ -1,0 +1,46 @@
+.chess{
+    border: 20px solid green;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-auto-rows: minmax(100px auto);
+    color: black;
+}
+
+.chess > div:nth-child(odd) > div{
+    background-color: orange;
+    padding: 40px;
+    border: solid;
+}
+.chess > div:nth-child(even) > div{
+    background-color: red;
+    padding: 40px;
+    border: solid;
+}
+.chess > div:nth-child(even) > div:nth-child(odd){
+    background-color: orange;
+    border: solid;
+}
+.chess>div:nth-child(odd) >div:nth-child(odd){
+    background-color: red;
+    border: solid;
+}
+
+.nav-bar{
+    position: relative;
+    
+}
+
+nav{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-between ;
+}
+
+a{
+    text-decoration: none;
+    
+}
+.nav-bar nav ul{
+    list-style: none;
+}

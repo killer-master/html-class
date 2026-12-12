@@ -1,0 +1,64 @@
+.text{
+    color: #db0e0e;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+
+    line-height: 2.5;
+    word-spacing: 5px;
+    letter-spacing: 5px;
+    white-space: nowrap;
+    white-space: wrap;
+}
+
+.box{
+    border-style: solid;
+    width: 400px;
+    height: 400px;
+    border-width: 8px;
+    border-color: red;
+    border-left-style: double;
+    border-right-style: dotted;
+    
+    border-top: 2px double green;
+    border: 10px solid blue;
+
+    border-top-left-radius: 200px;
+    border-bottom-right-radius: 200px;
+    border-radius: 20px 50px 30px 80px;
+    border-radius: 50px;
+
+    margin-bottom: 200px;
+    margin-left: 10px; 
+    padding-left: 50px;
+    padding-bottom: 50px;
+
+    margin: 50px;
+    padding: 50px;
+
+    margin: 10px 30px;
+    padding: 20px 10px;
+
+    margin: 10px 20px;
+    margin: 20px 40px 20px 10px;
+    margin: 30px auto;
+
+    box-shadow: -15px 20px 35px -40px gray,
+                -15px 30px 35px -9px yellow,
+                -15px 20px 35px -9px blue,
+                inset -15px 20px 35px -20px red;
+
+    text-align: center;
+    font-size: 30px;
+    font-family: cursive;
+    font-weight: bold;
+    text-shadow: -10px 10px 5px gray;
+    /* unsplash, freepik pexel */
+}
+
+/* box-shadow: x y blur spread color; */

@@ -1,0 +1,52 @@
+.wrap>div{
+    padding: 20px;
+    border: 1px solid;
+}
+
+.static{
+    position: static;
+    background-color: red;
+    top: 300px;
+}
+
+.relative{
+    background-color: purple;
+    position: relative;
+    top: 20px;
+    height: 150px;
+    z-index: 5;
+}
+
+.absolute{
+    background-color: orange;
+    position: absolute;
+    top: 20%;
+    right: 0;
+    z-index: 6;
+}
+
+.ball{
+    width: 60px;
+    height: 60px;
+    background-color: orange;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 0;
+    
+}
+
+.fixed{
+    background-color: yellow;
+    position: fixed;
+    top: 30%;
+    left: 20px;
+    z-index: 9999;
+}
+
+.sticky{
+    background-color: hotpink;
+    position: sticky;
+    top: 0;
+    bottom: 0;
+
+}

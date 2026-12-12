@@ -1,0 +1,83 @@
+:root{
+    --leslie: orange;
+    --amadi: blue;
+    --ws: 100px;
+    --wl: 300px;
+}
+
+/* Decendeant selector*/
+
+.warp ul{
+    border: 5px solid red;
+}
+
+/* child selector */
+
+.warp > ul {
+    border: 5px solid green;
+}
+
+.warp li{
+    color: blue;
+}
+
+.warp > ul > li{
+    color: yellow;
+}
+
+.first{
+    color: purple !important;
+}
+
+/* adjacent sibling */
+
+.first + li {
+    color: pink !important;
+}
+
+/* General  sibling */
+
+.first ~ li {
+    color: brown !important;
+}
+
+/* first and last  */
+
+.warp > ul >li > ul >li {
+    border-bottom: 1px solid green;
+}
+
+.warp > ul > li > Ul > li:first-child{
+    border: none;
+}
+
+.warp > ul > li > Ul > li:last-child{
+    border: none;
+}
+
+/* button */
+
+.wrapper{
+    margin-bottom: 100px;
+}
+
+.wrapper > button{
+    border: none;
+    background-color: var(--leslie);
+    width: var(--ws);
+    height: 35px;
+    text-transform: capitalize;
+    border-radius: 1000vmax;
+}
+
+.wrapper > button:hover{
+    background-color: var(--amadi);
+}
+
+.wrapper > button:active{
+    background-color: red;
+}
+
+.wrapper > button:focus{
+    width: var(--wl);
+}

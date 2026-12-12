@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bootstrap</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+
+<body>
+    <!-- Accordion start (bs5-accordion-default)-->
+    <section>
+        <div class="accordion" id="accordionExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        Accordion Item #1
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        This is the first item's accordion body.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- Accordion ends --> <br>
+
+    <!-- Accordion start (bs5-accordion-flush)-->
+    <section>
+        <div class="accordion accordion-flush" id="accordionFlushExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="flush-headingOne">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="true" aria-controls="flush-collapseOne">
+                        Accordion Item #1
+                    </button>
+                </h2>
+                <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body">
+                        This is the first item's accordion body.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Accordion end (bs5-accordion-default)--> <br><br>
+
+
+    <!-- Alart stats (bs5-alert-deafut) -->
+    <section>
+        <div class="alert alert-primary" role="alert">
+            <strong>Alert Heading</strong> Some Word
+        </div>
+    </section>
+    <!-- Alart ends --> <br>
+
+    <!-- Alart starts (bs5-alert-additional-content) -->
+    <section>
+        <div class="alert alert-primary" role="alert">
+            <h4 class="alert-heading">Alert Heading</h4>
+            <p>Alert Content</p>
+            <hr>
+            <p class="mb-0">Alert Description</p>
+        </div>
+    </section>
+    <!-- Alart end (bs5-alert-additional-content) --> <br>
+
+    <!-- Alart starts (bs5-alert-closable) -->
+    <section>
+        <div class="alert alert-primary alert-dismissible fade show" role="alert">
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            <strong>Alert Heading</strong> Alert Content
+        </div>
+    </section>
+    <!-- Alart ends (bs5-alert-closable) --> <br>
+
+    <!-- Alart start (bs5-alert-dismissable) -->
+    <section>
+        <div class="alert alert-primary alert-dismissible fade show " role="alert">
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+
+            <strong>Holy guacamole!</strong> You should check in on some of
+            those fields below.
+        </div>
+    </section>
+    <!-- Alart ends --> <br>
+
+    <!-- Alart start (bs5-alert-link) -->
+    <section>
+        <div class="alert alert-primary" role="alert">
+            <strong>Warning!</strong><a href="#" class="alert-link">Click Here</a>
+        </div>
+    </section>
+    <!-- Alart ends --> <br><br>
+
+
+    <!-- Badge start (bs5-badge-default) -->
+    <section>
+        <span class="badge bg-primary">New!</span>
+
+    </section>
+    <!-- Badge end --> <br>
+
+    <!-- Badge start (bs5-badge-heading) -->
+    <section>
+        <h1-6>Example heading<span class="badge bg-primary">New</span></h1-6>
+    </section>
+    <!-- Badge end --> <br>
+
+    <!-- Badge start (bs5-badge-button) -->
+    <section>
+        <button class="btn btn-primary">
+            Notifications
+            <span class="badge bg-primary">12</span>
+        </button>
+    </section>
+    <!-- Badge end --> <br>
+
+    <!-- Badge start (bs5-badge-positioned) -->
+    <section>
+        <button class="btn btn-primary position-relative">
+            Inbox
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                99+
+                <span class="visually-hidden">unread messages</span>
+            </span>
+        </button>
+    </section>
+    <!-- Badge end --> <br><br>
+
+
+    <!-- breadcrumb start (bs5-breadcrumb-default) -->
+    <section>
+        <nav class="breadcrumb">
+            <a class="breadcrumb-item" href="#">Main</a>
+            <a class="breadcrumb-item" href="#">Sub</a>
+            <span class="breadcrumb-item active" aria-current="page">Active</span>
+        </nav>
+
+    </section>
+    <!-- breadcrumb end --> <br>
+
+    <!-- breadcrumb start (bs5-breadcrumb-list) -->
+    <section>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">Main</a></li>
+                <li class="breadcrumb-item"><a href="#">Sub</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Active</li>
+            </ol>
+        </nav>
+    </section>
+    <!-- breadcrumb end --> <br><br>
+
+
+    <!-- buttons start (bs5-button-default) -->
+    <section>
+        <button type="button" class="btn btn-primary">
+            Button
+        </button>
+    </section>
+    <!-- buttons end --> <br>
+
+    <!-- buttons start (bs5-button-outline) -->
+    <section>
+        <button type="button" class="btn btn-outline-primary">
+            Button
+        </button>
+    </section>
+    <!-- buttons end --> <br>
+
+    <!-- buttons start (bs5-button-sizes) -->
+    <section>
+        <button type="button" class="btn btn-primary btn-lg">
+            Button
+        </button>
+    </section>
+    <!-- buttons end --> <br>
+
+    <!-- buttons start (bs5-button-disabled-a) -->
+    <section>
+        <a href="#" class="btn btn-primary active disabled" role="button">Button</a>
+    </section>
+    <!-- buttons end --> <br>
+
+    <!-- buttons start (bs5-button-block) -->
+    <section>
+        <div class="d-grid gap-2">
+            <button type="button" name="" id="" class="btn btn-primary">
+                Button
+            </button>
+        </div>
+    </section>
+    <!-- buttons end --> <br>
+
+    <!-- buttons start (bs5-button-toggle) -->
+    <section>
+        <button type="button" class="btn btn-inline-primary active" data-bs-toggle="button" aria-pressed="false" autocomplete="off">
+            Button
+        </button>
+    </section>
+    <!-- buttons end --> <br>
+
+    <!-- buttons start (bs5-button-checkbox) -->
+    <section>
+        <div class="btn-group" role="group" data-bs-toggle="buttons">
+            <label class="btn btn-primary active">
+                <input type="checkbox" class="me-2" name="" id="" checked autocomplete="off" />
+                Choice
+            </label>
+            <label class="btn btn-primary">
+                <input type="checkbox" class="me-2" name="" id="" autocomplete="off" />
+                Choice
+            </label>
+            <label class="btn btn-primary">
+                <input type="checkbox" class="me-2" name="" id="" autocomplete="off" />
+                Choice
+            </label>
+        </div>
+    </section>
+    <!-- buttons end --> <br>
+
+    <!-- buttons start (bs5-button-radio) -->
+    <section>
+        <div class="btn-group" data-bs-toggle="buttons">
+            <label class="btn btn-primary active">
+                <input type="radio" class="me-2" name="" id="" autocomplete="off" checked />
+                Choice
+            </label>
+            <label class="btn btn-primary">
+                <input type="radio" name="" id="" autocomplete="off" /> Choice
+            </label>
+            <label class="btn btn-primary">
+                <input type="radio" name="" id="" autocomplete="off" /> Choice
+            </label>
+        </div>
+    </section>
+    <!-- buttons end --> <br><br>
+
+
+    <!-- card start (bs5-card-default) -->
+    <section>
+        <div class="card">
+            <img class="card-img-top w-25" src="images/why-choose-us.jpg" alt="Title" />
+            <div class="card-body">
+                <h4 class="card-title">Title</h4>
+                <p class="card-text">Text</p>
+            </div>
+        </div>
+    </section>
+    <!-- card end --> <br>
+
+    <!-- card start (bs5-card-links) -->
+    <section>
+        <div class="card">
+            <img class="card-img-top w-25" src="images/why-choose-us.jpg" alt="Card image cap" />
+            <div class="card-body">
+                <h4 class="card-title">Title</h4>
+                <p class="card-text">Text</p>
+                <a href="#" class="card-link">Card link</a>
+                <a href="#" class="card-link">Another link</a>
+            </div>
+        </div>
+    </section>
+    <!-- card end --> <br>
+
+    <!-- card start (bs5-card-list) -->
+    <section>
+        <div class="card">
+            <img class="card-img-top w-25" src="images/why-choose-us.jpg" alt="Card image cap" />
+            <div class="card-body">
+                <h4 class="card-title">Title</h4>
+                <p class="card-text">Text</p>
+            </div>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">Item 1</li>
+                <li class="list-group-item">Item 2</li>
+                <li class="list-group-item">Item 3</li>
+            </ul>
+        </div>
+    </section>
+    <!-- card end --> <br><br>
+
+    <!-- card start (bs5-card-head-foot) -->
+    <section>
+        <div class="card">
+            <div class="card-header">Header</div>
+            <div class="card-body">
+                <h4 class="card-title">Title</h4>
+                <p class="card-text">Text</p>
+            </div>
+            <div class="card-footer text-muted">Footer</div>
+        </div>
+    </section>
+    <!-- card end --> <br><br>
+
+    <!-- card start (bs5-card-grid) -->
+    <section>
+        <div class="row">
+            <div class="col-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h3 class="card-title">Title</h3>
+                        <p class="card-text">Text</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h3 class="card-title">Title</h3>
+                        <p class="card-text">Text</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- card end --> <br>
+
+    <!-- card start (bs5-card-align) -->
+    <section>
+        <div class="card text-start">
+            <img class="card-img-top w-25" src="images/why-choose-us.jpg" alt="Title" />
+            <div class="card-body">
+                <h4 class="card-title">Title</h4>
+                <p class="card-text">Body</p>
+            </div>
+        </div>
+        <div class="card text-center w-25">
+            <img class="card-img-top" src="images/why-choose-us.jpg" alt="Title" />
+            <div class="card-body">
+                <h4 class="card-title">Title</h4>
+                <p class="card-text">Body</p>
+            </div>
+        </div>
+        <div class="card text-end w-25">
+            <img class="card-img-top" src="images/why-choose-us.jpg" alt="Title" />
+            <div class="card-body">
+                <h4 class="card-title">Title</h4>
+                <p class="card-text">Body</p>
+            </div>
+        </div>
+    </section>
+    <!-- card end --> <br>
+
+    <!-- card start (bs5-card-overlay) -->
+    <section>
+        <div class="card bg-dark text-white">
+            <img class="card-img w-25" src="images/why-choose-us.jpg" alt="Title" />
+            <div class="card-img-overlay">
+                <h4 class="card-title">Title</h4>
+                <p class="card-text">Text</p>
+            </div>
+        </div>
+    </section>
+    <!-- card end --> <br>
+
+    <!-- card start (bs5-card-horizontal) -->
+    <section>
+        <div class="card mb-3 w-100" style="max-width: 540px;">
+            <div class="row g-0">
+                <div class="col-md-4">
+                    <img src="images/why-choose-us.jpg" class="img-fluid rounded-start" alt="Card title" />
+                </div>
+                <div class="col-md-8">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">
+                            This is a wider card with supporting text below as a
+                            natural lead-in to additional content. This content is a
+                            little bit longer.
+                        </p>
+                        <p class="card-text">
+                            <small class="text-muted">Last updated 3 mins ago</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- card end --> <br>
+
+    <!-- card start (bs5-card-background-custom) -->
+    <section>
+        <div class="card" style=" background-color: orangered ;  border-color: darkblue; ">
+            <img class="card-img- w-25" src="images/why-choose-us.jpg" alt="Title" />
+            <div class="card-body">
+                <h4 class="card-title">Title</h4>
+                <p class="card-text">Text</p>
+            </div>
+        </div>
+    </section>
+    <!-- card end --> <br>
+
+    <!-- card start (bs5-card-border) -->
+    <section>
+        <div class="card border-primary">
+            <img class="card-img-top w-25" src="images/why-choose-us.jpg" alt="Title" />
+            <div class="card-body">
+                <h4 class="card-title">Title</h4>
+                <p class="card-text">Text</p>
+            </div>
+        </div>
+    </section>
+    <!-- card end --> <br>
+
+    <!-- card start (bs5-card-groups) -->
+    <section>
+        <div class="card-group">
+            <div class="card">
+                <img class="card-img-top" src="images/why-choose-us.jpg" alt="Card image cap" />
+                <div class="card-body">
+                    <h4 class="card-title">Title</h4>
+                    <p class="card-text">Text</p>
+                </div>
+            </div>
+            <div class="card">
+                <img class="card-img-top" src="images/why-choose-us.jpg" alt="Card image cap" />
+                <div class="card-body">
+                    <h4 class="card-title">Title</h4>
+                    <p class="card-text">Text</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- card end --> <br><br>
+
+
+    <!-- carousel start (bs5-carousel-default) -->
+    <section>
+        <div id="carouselId" class="carousel slide" data-bs-ride="carousel">
+            <ol class="carousel-indicators">
+                <li data-bs-target="#carouselId" data-bs-slide-to="0" class="active" aria-current="true" aria-label="First slide"></li>
+                <li data-bs-target="#carouselId" data-bs-slide-to="1" aria-label="Second slide"></li>
+                <li data-bs-target="#carouselId" data-bs-slide-to="2" aria-label="Third slide"></li>
+            </ol>
+            <div class="carousel-inner" role="listbox">
+                <div class="carousel-item active">
+                    <img src="images/why-choose-us.jpg" class="w-100 d-block" alt="First slide" />
+                </div>
+                <div class="carousel-item">
+                    <img src="images/why-choose-us.jpg" class="w-100 d-block" alt="Second slide" />
+                </div>
+                <div class="carousel-item">
+                    <img src="images/why-choose-us.jpg" class="w-100 d-block" alt="Third slide" />
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselId" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselId" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+    <!-- carousel end --> <br>
+
+    <!-- carousel start (bs5-carousel-caption) -->
+    <section>
+        <div id="carouselId" class="carousel slide" data-bs-ride="carousel">
+            <ol class="carousel-indicators">
+                <li data-bs-target="#carouselId" data-bs-slide-to="0" class="active" aria-current="true" aria-label="First slide"></li>
+                <li data-bs-target="#carouselId" data-bs-slide-to="1" aria-label="Second slide"></li>
+                <li data-bs-target="#carouselId" data-bs-slide-to="2" aria-label="Third slide"></li>
+            </ol>
+            <div class="carousel-inner" role="listbox">
+                <div class="carousel-item active">
+                    <img src="images/why-choose-us.jpg" class="w-100 d-block" alt="First slide" />
+                    <div class="carousel-caption d-none d-md-block">
+                        <h3>Title</h3>
+                        <p>Description</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/why-choose-us.jpg" class="w-100 d-block" alt="Second slide" />
+                    <div class="carousel-caption d-none d-md-block">
+                        <h3>Title</h3>
+                        <p>Description</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/why-choose-us.jpg" class="w-100 d-block" alt="Third slide" />
+                    <div class="carousel-caption d-none d-md-block">
+                        <h3>Title</h3>
+                        <p>Description</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselId" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselId" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+    <!-- carousel end --> <br>
+
+
+    <!-- collapse start (bs5-collapse-default) -->
+    <section>
+        <p>
+            <a class="btn btn-primary" data-bs-toggle="collapse" href="#contentId" aria-expanded="false" aria-controls="contentId">
+                Show
+            </a>
+        </p>
+        <div class="collapse" id="contentId"></div>
+    </section>
+    <!-- collapse end --> <br>
+
+    <!-- collapse start (bs5-collapse-button) -->
+    <section>
+        <p>
+            <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#contentId" aria-expanded="false" aria-controls="contentId">
+                Show
+            </button>
+        </p>
+        <div class="collapse" id="contentId"></div>
+    </section>
+    <!-- collapse end --> <br><br>
+
+
+    <!-- dropdown start (bs5-dropdown-defaut) -->
+    <section>
+        <div class="dropdown">
+            <button class="btn btn-secondary dropdown-toggle" type="button" id="triggerId" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                Dropdown
+            </button>
+            <div class="dropdown-menu" aria-labelledby="triggerId">
+                <a class="dropdown-item" href="#">Action</a>
+                <a class="dropdown-item disabled" href="#">Disabled action</a>
+                <h6 class="dropdown-header">Section header</h6>
+                <a class="dropdown-item" href="#">Action</a>
+                <div class="dropdown-divider"></div>
+                <a class="dropdown-item" href="#">After divider action</a>
+            </div>
+        </div>
+    </section>
+    <!-- dropdown end --> <br>
+
+    <!-- dropdown start (bs5-dropdown-split) -->
+    <section>
+        <div class="btn-group">
+            <button type="button" class="btn btn-secondary">Split dropdown</button>
+            <button type="button" class="btn btn-secondary dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <span class="visually-hidden">Toggle Dropdown</span>
+            </button>
+            <div class="dropdown-menu">
+                <a class="dropdown-item" href="#">Action</a>
+                <a class="dropdown-item disabled" href="#">Disabled action</a>
+                <div class="dropdown-divider"></div>
+                <a class="dropdown-item" href="#">Separated link</a>
+            </div>
+        </div>
+    </section>
+    <!-- dropdown end --> <br>
+
+    <!-- dropdown start (bs5-dropdown-sized) -->
+    <section>
+        <div class="dropdown open">
+            <button class="btn btn-secondary btn-sm dropdown-toggle" type="button" id="triggerId" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                Dropdown Sized
+            </button>
+            <div class="dropdown-menu" aria-labelledby="triggerId">
+                <a class="dropdown-item" href="#">Action</a>
+                <a class="dropdown-item disabled" href="#">Disabled action</a>
+                <h6 class="dropdown-header">Section header</h6>
+                <a class="dropdown-item" href="#">Action</a>
+                <div class="dropdown-divider"></div>
+                <a class="dropdown-item" href="#">After divider action</a>
+            </div>
+        </div>
+
+    </section>
+    <!-- dropdown end --> <br>
+
+    <!-- dropdown start (bs5-dropdown-alignment) -->
+    <section>
+        <div class="btn-group">
+            <button class="btn btn-secondary dropdown-toggle" type="button" id="triggerId" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                This dropdown's menu is start/end-aligned
+            </button>
+            <div class="dropdown-menu dropdown-menu-start" aria-labelledby="triggerId">
+                <a class="dropdown-item" href="#">Action</a>
+                <a class="dropdown-item disabled" href="#">Disabled action</a>
+                <h6 class="dropdown-header">Section header</h6>
+                <a class="dropdown-item" href="#">Action</a>
+                <div class="dropdown-divider"></div>
+                <a class="dropdown-item" href="#">After divider action</a>
+            </div>
+        </div>
+
+    </section>
+    <!-- dropdown end --> <br><br>
+
+
+    <!-- list start () -->
+    <section>
+        bs5-list
+    </section>
+    <!-- list end --> <br><br>
+
+
+    <!-- modal start (bs5-modal-default) -->
+    <section>
+        <!-- Modal trigger button -->
+        <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#modalId">
+            modal
+        </button>
+        <!-- Modal Body -->
+        <!-- if you want to close by clicking outside the modal, delete the last endpoint:data-bs-backdrop and data-bs-keyboard -->
+        <div class="modal fade" id="modalId" tabindex="-1" data-bs-backdrop="static" data-bs-keyboard="false" role="dialog" aria-labelledby="modalTitleId" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-sm" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="modalTitleId">
+                            Modal title
+                        </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">Body</div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                            Close
+                        </button>
+                        <button type="button" class="btn btn-primary">Save</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- modal end --> <br>
+
+    <!-- modal start (bs5-modal-grid) -->
+    <section>
+        <!--  Modal trigger button  -->
+        <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#modalId">
+            modal grid
+        </button>
+
+        <!-- Modal Body-->
+        <div class="modal fade" id="modalId" tabindex="-1" role="dialog" aria-labelledby="modalTitleId" aria-hidden="true">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="modalTitleId">
+                            Modal title
+                        </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="container-fluid">Add rows here</div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                            Close
+                        </button>
+                        <button type="button" class="btn btn-primary">Save</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- modal end --> <br>
+
+    <!-- modal start (bs5-modal-toggle) -->
+    <section>
+        <div class="modal fade" id="exampleModalToggle" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalToggleLabel">
+                            Modal 1
+                        </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        Show a second modal and hide this one with the button
+                        below.
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-primary" data-bs-target="#exampleModalToggle2" data-bs-toggle="modal">
+                            Open second modal
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="exampleModalToggle2" aria-hidden="true" aria-labelledby="exampleModalToggleLabel2" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalToggleLabel2">
+                            Modal 2
+                        </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        Hide this modal and show the first with the button below.
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-primary" data-bs-target="#exampleModalToggle" data-bs-toggle="modal">
+                            Back to first
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a class="btn btn-primary" data-bs-toggle="modal" href="#exampleModalToggle" role="button">Modal toggle</a>
+    </section>
+    <!-- modal end --> <br>
+
+    <!-- modal start (bs5-modal-sizes) -->
+    <section>
+        <!-- Button trigger modal -->
+        <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#modalId">
+            modal sizes
+        </button>
+
+        <!-- Modal -->
+        <div class="modal fade" id="modalId" tabindex="-1" role="dialog" aria-labelledby="modalTitleId" aria-hidden="true">
+            <div class="modal-dialog modal-sm modal-fullscreen" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="modalTitleId">
+                            Modal title
+                        </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">Body</div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                            Close
+                        </button>
+                        <button type="button" class="btn btn-primary">Save</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- modal end --> <br>
+
+    <!-- modal start (bs5-modal-customize) -->
+    <section>
+        <!-- Button trigger modal -->
+        <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#modalId">
+            modal customize
+        </button>
+
+        <!-- Modal -->
+        <div class="modal fade" id="modalId" tabindex="-1" role="dialog" aria-labelledby="modalTitleId" aria-hidden="true">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="modalTitleId">
+                            Modal title
+                        </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="container-fluid">Add rows here</div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                            Close
+                        </button>
+                        <button type="button" class="btn btn-primary">Save</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- modal end --> <br><br>
+
+
+    <!-- navbar start (bs5-navbar-default) -->
+    <section>
+        <nav class="navbar navbar-expand-sm navbar-light bg-danger">
+            <div class="container">
+                <a class="navbar-brand" href="#">Navbar</a>
+                <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavId" aria-controls="collapsibleNavId" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavId">
+                    <ul class="navbar-nav me-auto mt-2 mt-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#" aria-current="page">Home
+                                <span class="visually-hidden">(current)</span></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Link</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="dropdownId" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Dropdown</a>
+                            <div class="dropdown-menu" aria-labelledby="dropdownId">
+                                <a class="dropdown-item" href="#">Action 1</a>
+                                <a class="dropdown-item" href="#">Action 2</a>
+                            </div>
+                        </li>
+                    </ul>
+                    <form class="d-flex my-2 my-lg-0">
+                        <input class="form-control me-sm-2" type="text" placeholder="Search" />
+                        <button class="btn btn-outline-success my-2 my-sm-0" type="submit">
+                            Search
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+    </section>
+    <!-- navbar end --> <br>
+
+    <!-- navbar start (bs5-navbar-placement) -->
+    <section>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">Navbar</a>
+                <button class="navbar-toggler hidden-lg-up" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavId" aria-controls="collapsibleNavId" aria-expanded="false" aria-label="Toggle navigation"></button>
+                <div class="collapse navbar-collapse" id="collapsibleNavId">
+                    <ul class="navbar-nav me-auto mt-2 mt-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#" aria-current="page">Home
+                                <span class="visually-hidden">(current)</span></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Link</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="dropdownId" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Dropdown</a>
+                            <div class="dropdown-menu" aria-labelledby="dropdownId">
+                                <a class="dropdown-item" href="#">Action 1</a>
+                                <a class="dropdown-item" href="#">Action 2</a>
+                            </div>
+                        </li>
+                    </ul>
+                    <form class="d-flex my-2 my-lg-0">
+                        <input class="form-control me-sm-2" type="text" placeholder="Search" />
+                        <button class="btn btn-outline-success my-2 my-sm-0" type="submit">
+                            Search
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </section>
+    <!-- navbar end --> <br>
+
+    <!-- navbar start (bs5-navbar-offcanvas) -->
+    <section>
+        <nav class="navbar navbar-light bg-light fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Navbar</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                            Offcanvas
+                        </h5>
+                        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Link</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="dropdownId" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Dropdown</a>
+                                <div class="dropdown-menu" aria-labelledby="dropdownId">
+                                    <a class="dropdown-item" href="#">Action 1</a>
+                                    <a class="dropdown-item" href="#">Action 2</a>
+                                </div>
+                            </li>
+                        </ul>
+                        <form class="d-flex">
+                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                            <button class="btn btn-outline-success" type="submit">
+                                Search
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+    </section>
+    <!-- navbar end --> <br><br>
+
+
+    <!-- nav start (bs5-nav-tabs) -->
+    <section>
+        <!-- Nav tabs -->
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home" type="button" role="tab" aria-controls="home" aria-selected="true">
+                    Home
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile" type="button" role="tab" aria-controls="profile" aria-selected="false">
+                    Profile
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="messages-tab" data-bs-toggle="tab" data-bs-target="#messages" type="button" role="tab" aria-controls="messages" aria-selected="false">
+                    Messages
+                </button>
+            </li>
+        </ul>
+        <!-- Tab panes -->
+        <div class="tab-content">
+            <div class="tab-pane active" id="home" role="tabpanel" aria-labelledby="home-tab">
+                home
+            </div>
+            <div class="tab-pane" id="profile" role="tabpanel" aria-labelledby="profile-tab">
+                profile
+            </div>
+            <div class="tab-pane" id="messages" role="tabpanel" aria-labelledby="messages-tab">
+                messages
+            </div>
+        </div>
+
+    </section>
+    <!-- nav end --> <br>
+
+    <!-- nav start (bs5-nav-tabs) -->
+    <section>
+        <!-- Nav tabs -->
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home" type="button" role="tab" aria-controls="home" aria-selected="true">
+                    Home
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile" type="button" role="tab" aria-controls="profile" aria-selected="false">
+                    Profile
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="messages-tab" data-bs-toggle="tab" data-bs-target="#messages" type="button" role="tab" aria-controls="messages" aria-selected="false">
+                    Messages
+                </button>
+            </li>
+        </ul>
+
+        <!-- Tab panes -->
+        <div class="tab-content">
+            <div class="tab-pane active" id="home" role="tabpanel" aria-labelledby="home-tab">
+                home
+            </div>
+            <div class="tab-pane" id="profile" role="tabpanel" aria-labelledby="profile-tab">
+                profile
+            </div>
+            <div class="tab-pane" id="messages" role="tabpanel" aria-labelledby="messages-tab">
+                messages
+            </div>
+        </div>
+    </section>
+    <!-- nav end --> <br>
+
+    <!-- nav start (bs5-nav-tabs-pills-dropdown) -->
+    <section>
+        <ul class="nav nav-tabs">
+            <li class="nav-item">
+                <a href="#" class="nav-link active" aria-current="page">Active</a>
+            </li>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Dropdown</a>
+                <div class="dropdown-menu">
+                    <a class="dropdown-item" href="#">Action</a>
+                    <a class="dropdown-item" href="#">Another action</a>
+                    <div class="dropdown-divider"></div>
+                    <a class="dropdown-item" href="#">Action</a>
+                </div>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">Another link</a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link disabled">Disabled</a>
+            </li>
+        </ul>
+    </section>
+    <!-- nav end --> <br>
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

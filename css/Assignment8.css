@@ -1,0 +1,209 @@
+:root{
+    --white: white;
+    --blue: #3535bb;
+    --green: green;
+    --black: black;
+    --light-blue: #4747ff;
+    --gray: #242424;
+}
+
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+font-family: sans-serif;
+text-transform: capitalize;
+}
+
+.nav-section{
+    position: relative;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 23px 30px;
+    /* position: absolute; */
+}
+
+.navbar > .nav-items{
+    text-decoration: none; 
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.navbar > .nav-items:hover{
+    border-bottom: solid var(--green);
+}
+
+.navbar .nav-items a{
+    text-decoration: none;
+    color: var(--black);
+    font-size: 12px;
+}
+
+.nav-section .navbar a{
+    text-decoration: none;
+}
+
+.nav-section .navbar .brand{
+    color: var(--black);
+    font-weight: 800;
+    font-size: 1.1rem;
+    color: var(--blue);
+}
+ .navbar .link{
+    color: var(--white);
+    /* border: solid; */
+    background-color: var(--blue);
+    padding: .5rem;
+    border-radius: 60px 0px 60px 0px;
+ }
+
+.nav-section .navbar .contact{
+    color: var(--light-blue);
+    border: 1.5px solid var(--light-blue);
+    padding: .5rem;
+    border-radius: 1000vmax;
+    font-size: 13px;
+}
+.navbar .contact:hover{
+    background-color: var(--light-blue);
+    color: var(--white);
+}
+
+/* section 2 */
+
+.background{
+   background-color: red; 
+   background-image: url(../images/2151051282.jpg);
+   height: 42rem;
+   background-size: cover;
+   position: relative;
+}
+
+h1{
+    position: absolute;
+    bottom: 20%;
+    text-align: center;
+    color: var(--white);
+    padding: 15px 290px 15px 290px;
+    line-height: 2;
+    font-size: 2.4rem;
+}
+
+.background h1 p{
+    border: solid;
+    border-radius: 1000vmax;
+    display: inline-flex;
+    padding: 5px 40px;
+    font-size: .8rem;
+}
+
+/* section 3 */
+
+.computer{
+    display: flex;
+    margin-top: 3rem;
+    margin-left: 7rem;
+    margin-right: 7rem;
+    margin-bottom: 4.8rem;
+    gap: 10px;
+    font-size: 0.9rem;
+    align-items: center;
+    line-height: 2;
+}
+
+.second{
+    width: 100rem;
+    height: 23rem;
+    background-color: aqua;
+    background-image: url(../images/first.jpg);
+    background-size: cover;
+}
+.flex{
+    display: flex;
+    gap: 5px;
+}
+.custom .computer .flex .h3{
+    color: var(--gray);
+    font-size: 1.3rem;
+    margin-right: 15px;
+}
+
+.custom .computer .first h2{
+    font-size: 1.8rem;
+    color: var(--gray);
+}
+
+/* sectiion 4 */
+
+.custom2{
+    background-color: #b3e9e9;
+    height: 34rem;
+    padding: 5px;
+}
+
+.transform{
+    display: flex;
+    margin-top: 5px;
+    margin-left: 4.8rem;
+    margin-right: 4.8rem;
+    margin-bottom: 2px;
+    gap: 3rem;
+    font-size: 1rem;
+    align-items: center;
+    line-height: 2;
+}
+
+.development{
+    width: 60rem;
+    height: 31rem;
+    background-color: aqua;
+    background-image: url(../video/secound.gif);
+    background-size: cover;
+}
+/* .flex{
+    display: flex;
+    gap: 5px;
+} */
+/* .custom2 .transform .flex .h3{
+    color: var(--gray);
+    font-size: 1rem;
+    margin-right: 15px;
+} */
+
+.custom2 .transform .first h2{
+    font-size: 1.6rem;
+    color: var(--gray);
+}
+
+/* section 5 */
+
+.grid .shadow{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: minmax(410px, auto);
+    padding: 4rem 9rem;
+    gap: 1.5rem;
+    font-weight: lighter;
+    color: var(--gray);
+}
+
+.grid .shadow .pic{
+    box-shadow: -1px 1px 10px gray;
+    padding: 20px;
+}
+
+.grid .shadow h3{
+    text-align: center;
+    color: var(--gray);
+    padding: 1rem;
+}
+
+.grid h2{
+    text-align: center;
+    padding-top: 3rem;
+}

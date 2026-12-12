@@ -1,0 +1,279 @@
+/* line 192 class= class/id */
+
+/* to start using a class element we must start with a fullstop */
+.me{
+    color: blue;
+}
+
+/* to start usig an id attribute we must start with an "#" */
+#me{
+    color: red;
+}/* note an id tag is prefferable used once not like the class attribue which can be used mulitple times */
+
+
+/* line 192 class= class/id */
+
+.text{
+    color: #db0e0e; /* to color a text */
+    font-size: 20px; /* to set a size for a text */
+    font-weight: bold; /* used to define the thickness or boldness of a text which rangesfrom 100-900 */
+    font-style: italic; /* used to style a text either italics or normal */
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; /* used to pick a text decoration */
+
+    text-align: center ; /* aligns our text to left, right, center and justify */
+    text-decoration: underline; /* used to add stylistic element like underlines, overline, line-through */
+    text-transform: uppercase; /* applies three values to your text, uppercase, lowercase and capitalize. */
+    
+    
+    line-height: 2.5; /* used to control the amount of space between lines */
+    word-spacing: 5px; /* used to control the space between word */
+    letter-spacing: 5px; /* used to control the space between letters */
+    white-space: nowrap; /* controls how whitespace (space, tabs, and line breake) is handled */
+    white-space: wrap;
+}
+
+/* line 203 class= shadow */
+
+.box{
+    border-style: solid;
+    width: 400px;
+    height: 400px;
+    border-width: 8px;
+    border-color: red;
+    border-left-style: double;
+    border-right-style: dotted;
+    
+    border-top: 2px double green;
+    border: 10px solid blue;
+
+    border-top-left-radius: 200px;
+    border-bottom-right-radius: 200px;
+    border-radius: 20px 50px 30px 80px;
+    border-radius: 50px;
+
+    margin-bottom: 200px;
+    margin-left: 10px; 
+    padding-left: 50px;
+    padding-bottom: 50px;
+
+    margin: 50px;
+    padding: 50px;
+
+    margin: 10px 30px;
+    padding: 20px 10px;
+
+    margin: 10px 20px;
+    margin: 20px 40px 20px 10px;
+    margin: 30px auto;
+
+    box-shadow: -15px 20px 35px -40px gray,
+                -15px 30px 35px -9px yellow,
+                -15px 20px 35px -9px blue,
+                inset -15px 20px 35px -20px red;
+            /* box-shadow: x y blur spread color; */
+    text-align: center;
+    font-size: 30px;
+    font-family: cursive;
+    font-weight: bold;
+    text-shadow: -10px 10px 5px gray;
+}
+
+/* line 217 class= combinator */
+
+/* Decendeant selector*/
+
+/* descendant selector (space): 
+The descendant selector matches all elements that are descendants of a specified element. */
+.warp ul{
+    border: 5px solid red;
+}
+
+
+/* child selector */
+
+/* child selector (>): 
+The child selector selects all elements that are the children of a specified element. */
+.warp > ul {
+    border: 5px solid green;
+}
+
+.warp li{
+    color: blue;
+}
+
+.warp > ul > li{
+    color: yellow;
+}
+
+.first{
+    color: purple ;
+}
+
+/* adjacent sibling */
+
+/* adjacent sibling selector (+):
+The adjacent sibling selector is used to select an element that is directly after another specific element. */
+.first + li {
+    color: pink !important;
+}
+
+/* General  sibling */
+
+/* general sibling selector (~):
+The general sibling selector selects all elements that are next siblings of a specified element. */
+.first ~ li {
+    color: brown !important;
+}
+
+/* first and last  */
+
+.warp > ul >li > ul >li {
+    border-bottom: 1px solid green;
+}
+
+.warp > ul > li > Ul > li:first-child{
+    border: none;
+}
+
+.warp > ul > li > Ul > li:last-child{
+    border: none;
+}
+
+/*
+ 
+PSEUDO CLASSES
+A pseudo-class is used to define a special state of an element.
+
+The syntax of pseudo-classes: selector:pseudo-class e.g: a:hover{}.
+
+link
+visited
+hover
+active
+focus. 
+*/
+
+/* line 260 class= navbar */
+
+
+/* line 267 class= position */
+.wrap>div{
+    padding: 20px;
+    border: 1px solid;
+}
+
+.static{
+    position: static;
+    background-color: red;
+    top: 300px;
+}
+
+.relative{
+    background-color: purple;
+    position: relative;
+    top: 20px;
+    height: 150px;
+    z-index: 5;
+}
+
+.absolute{
+    background-color: orange;
+    position: absolute;
+    top: 20%;
+    right: 0;
+    z-index: 6;
+}
+
+.ball{
+    width: 60px;
+    height: 60px;
+    background-color: orange;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 0;
+    
+}
+
+.fixed{
+    background-color: yellow;
+    position: fixed;
+    top: 30%;
+    left: 20px;
+    z-index: 9999;
+}
+
+.sticky{
+    background-color: hotpink;
+    position: sticky;
+    top: 0;
+    bottom: 0;
+
+}
+
+
+.transition div .btn{
+    margin-bottom: 8rem;
+    /* transition-property: transform;
+    transition-duration: 0.3s;
+    transition-timing-function: ease;
+    transition-delay: 0s; */
+
+    /* transition: transform 0.3s ease 0s, background-color 0.3s ease 0s, border 0.3s ease 0s; */
+
+    transition: all 0.3s ease 0s;   
+}
+
+.transition div .btn:hover{
+    transform: translateY(-10px);
+    background-color: blue;
+    border: blue;
+}
+
+.animation h1{
+    margin-bottom: 8rem;
+
+    /* animation-name: slideinleft;
+    animation-duration: 1s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: both; */
+
+    animation: slideinleft 1s ease-in 0s 1 normal both;
+}
+
+@keyframes slideinleft{
+    from {
+        transform: translateX(-300px);
+    }
+
+    to{
+        transform: translateX(0);
+    }
+
+}
+.test img{
+    height: 10rem;
+    transform: translatey(-100px) rotate(360deg) scale(1.2);
+    transition-duration: 3s;
+    transition-timing-function: ease-in;
+    transition-delay: 2s;
+} 
+
+.circle{
+    background-color: aqua;
+    display: inline;
+    padding: 50px;
+    position: absolute;
+    left: 50%;
+    translate: -50%;
+    border-radius: 50%;
+    transition: background-color 1s, transform 1s 0.3s ease-in;
+}
+
+.circle:hover{
+    background-color: orange;
+    transform: rotate(360deg);
+}
+
